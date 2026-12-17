@@ -16,10 +16,9 @@
 //   jdom2         2.0.6.1 (XXE injection)
 //   commons-lang3 3.21.0  (>= 3.18.0 uncontrolled recursion)
 //   httpclient    4.5.14  (>= 4.5.13 cross-site scripting)
-//   kotlin-gradle-plugin 2.4.21 (>= 2.4.20-Beta1 unsafe build-cache
-//                          deserialization). Pinned to 2.4.21 to match the
-//                          Kotlin version the app already compiles with, so the
-//                          build toolchain stays internally consistent with AGP.
+//   kotlin-gradle-plugin 2.5.0 (>= 2.4.20-Beta1 unsafe build-cache
+//                          deserialization). Plugin and API pins match the
+//                          Kotlin Android plugin version in the catalog.
 buildscript {
     configurations.classpath {
         resolutionStrategy {
@@ -31,8 +30,8 @@ buildscript {
                 "org.jdom:jdom2:2.0.6.1",
                 "org.apache.commons:commons-lang3:3.22.0",
                 "org.apache.httpcomponents:httpclient:4.5.14",
-                "org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21",
-                "org.jetbrains.kotlin:kotlin-gradle-plugin-api:2.4.21"
+                "org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0",
+                "org.jetbrains.kotlin:kotlin-gradle-plugin-api:2.5.0"
             )
         }
     }
