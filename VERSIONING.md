@@ -74,8 +74,9 @@ Starting from `1.0.0`, each PR merged to `main` (in merge order):
 | #39 | Bump bcpkix-jdk18on 1.86 → 1.87 (build-classpath pin) | dep (build) → PATCH | 1.4.9 |
 | #40 | Bump com.android.application (AGP) 9.5.1 → 9.5.3 | dep (build) → PATCH | 1.4.10 |
 | #41 | Bump gradle-wrapper 9.9.2 → 9.9.3 | dep (build) → PATCH | 1.4.11 |
+| #42 | Bump Kotlin Android plugin and build-classpath plugin/API pins 2.4.21 → 2.5.0 (supersedes #43 and #44) | dep (build) → PATCH | 1.4.12 |
 
-**Current version: `1.4.11`** (`versionCode 10411`).
+**Current version: `1.4.12`** (`versionCode 10412`).
 
 > #34 (sonarqube 7.5 → 7.6) was closed, not merged: `7.6.0.18749` was already on
 > `main` via #36, so its diff was empty.
