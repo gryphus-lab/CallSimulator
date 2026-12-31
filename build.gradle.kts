@@ -31,7 +31,7 @@ buildscript {
                 "org.jdom:jdom2:2.0.6.1",
                 "org.apache.commons:commons-lang3:3.22.0",
                 "org.apache.httpcomponents:httpclient:4.5.14",
-                "org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21",
+                "org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0",
                 "org.jetbrains.kotlin:kotlin-gradle-plugin-api:2.4.21"
             )
         }
